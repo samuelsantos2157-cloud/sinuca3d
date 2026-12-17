@@ -1,10 +1,10 @@
 # Sinuca 3D
 
-Sinuca brasileira (bola da vez) em 3D, offline, para dois jogadores no mesmo computador. Protótipo, versão 0.1.0.
+Sinuca brasileira (bola da vez) em 3D, offline, para dois jogadores no mesmo computador, direto no navegador. Protótipo, versão 0.1.0.
 
 ## Como jogar
 
-Precisa do [Godot 4.8](https://godotengine.org/download). No Windows, abra `JOGAR.bat`; ou abra a pasta no Godot e aperte F5.
+No navegador: https://samuelsantos2157-cloud.github.io/sinuca3d/
 
 | Comando | Ação |
 |---|---|
@@ -33,4 +33,4 @@ godot --headless --path . -s testes/teste_jogo.gd
 
 ## Ainda não tem
 
-Efeito na bola (puxar, seguir, lateral), jogo contra o computador, online e versão para celular.
+Efeito na bola (puxar, seguir, lateral), jogo contra o computador, online e controles para celular.

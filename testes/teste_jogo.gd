@@ -32,6 +32,13 @@ func _rodar() -> void:
 	await process_frame
 
 	confere(jogo.no_menu, "abre no menu")
+	var Placar = load("res://scripts/placar.gd")
+	for no_navegador in [true, false]:
+		var placar = Placar.new()
+		placar.no_navegador = no_navegador
+		root.add_child(placar)
+		confere(placar.botao_sair.visible != no_navegador, "o botão Sair só existe fora do navegador")
+		placar.free()
 	jogo.tacar(Vector2.RIGHT, 0.5)
 	confere(not jogo.rolando, "no menu não taca")
 

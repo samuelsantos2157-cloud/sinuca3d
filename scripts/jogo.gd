@@ -263,13 +263,13 @@ func _montar_luzes() -> void:
 	e.background_color = Color(0.035, 0.04, 0.06)
 	e.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	e.ambient_light_color = Color(0.7, 0.72, 0.8)
-	e.ambient_light_energy = 0.45
+	e.ambient_light_energy = 0.3
 	e.tonemap_mode = Environment.TONE_MAPPER_FILMIC
 	ambiente.environment = e
 	add_child(ambiente)
 	var sol := DirectionalLight3D.new()
 	sol.rotation_degrees = Vector3(-65, 30, 0)
-	sol.light_energy = 0.5
+	sol.light_energy = 0.35
 	sol.shadow_enabled = true
 	add_child(sol)
 	for x in [-0.7, 0.7]:
@@ -277,7 +277,7 @@ func _montar_luzes() -> void:
 		lampada.position = Vector3(x, 1.2, 0)
 		lampada.light_color = Color(1.0, 0.94, 0.82)
 		lampada.omni_range = 3.5
-		lampada.light_energy = 0.9
+		lampada.light_energy = 0.45
 		add_child(lampada)
 
 

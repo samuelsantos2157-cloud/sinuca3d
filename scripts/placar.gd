@@ -12,6 +12,9 @@ var _forca: ProgressBar
 var _menu: Control
 var _titulo_menu: Label
 var _botao_jogar: Button
+var botao_sair: Button
+## No navegador não existe "sair": a pessoa fecha a aba.
+var no_navegador := OS.has_feature("web")
 
 
 func _ready() -> void:
@@ -85,7 +88,8 @@ func _montar_menu(raiz: Control) -> void:
 	_titulo_menu = _texto(caixa, 54)
 	_texto(caixa, 18).text = "Sinuca brasileira · 2 jogadores"
 	_botao_jogar = _botao(caixa, "Jogar", func(): jogar.emit())
-	_botao(caixa, "Sair", func(): sair.emit())
+	botao_sair = _botao(caixa, "Sair", func(): sair.emit())
+	botao_sair.visible = not no_navegador
 
 
 func _botao(pai: Control, rotulo: String, acao: Callable) -> Button:
