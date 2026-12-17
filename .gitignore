@@ -1,4 +1,4 @@
-.godot/
-*.import
-export/
-*.tmp
+node_modules/
+.node/
+*.log
+.DS_Store
